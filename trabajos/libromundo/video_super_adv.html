@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Reproductor personalizado</title>
+</head>
+<body>
+  <header>
+    <h1>Reproductor de vídeo personalizado</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>
+      Aquí el vídeo <strong>no tiene</strong> el atributo <code>controls</code>: los tres botones de abajo
+      los programamos nosotros con JavaScript. No te preocupes si aún no entiendes todo el código;
+      es solo una muestra de lo que viene.
+    </p>
+
+    <div id="reproductor">
+      <video id="video" src="html.mp4" width="320"></video>
+      <br>
+      <button id="play">Play</button>
+      <button id="skip">+5s</button>
+      <button id="loop">Loop Off</button>
+    </div>
+
+    <p><small>(Recuerda copiar <code>asuka_swimming.mp4</code> del laboratorio a esta carpeta.)</small></p>
+
+    <h2>Características del reproductor</h2>
+    <ul>
+      <li><strong>Reproducir / Pausar:</strong> al hacer clic se comprueba <code>video.paused</code>. Si está en pausa, reproduce y el texto cambia a “Pause”; si se reproduce, pausa y vuelve a “Play”.</li>
+      <li><strong>Saltar +5s:</strong> <code>video.currentTime += 5;</code> avanza 5 segundos.</li>
+      <li><strong>Bucle:</strong> alterna el valor booleano de <code>video.loop</code> y actualiza el texto a “Loop On/Off”.</li>
+      <li>Se obtienen referencias al vídeo y a los botones con <code>document.getElementById</code>.</li>
+    </ul>
+    <p>
+      <em>Nota:</em> el laboratorio original también incluye CSS para decorar este reproductor
+      (fondo oscuro, esquinas redondeadas, botones). En este sitio se omitió a propósito, porque
+      está hecho solo con HTML; el CSS se verá en fichas posteriores.
+    </p>
+
+    <p>
+      <a href="video_adv.html">← Video avanzado</a> |
+      <a href="audio.html">Audio →</a> |
+      <a href="index.html">Inicio</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>© 2026 LibroMundo.</small></p>
+  </footer>
+
+  <script>
+    const video = document.getElementById("video");
+    const playBtn = document.getElementById("play");
+    const skipBtn = document.getElementById("skip");
+    const loopBtn = document.getElementById("loop");
+
+    // PLAY / PAUSE
+    playBtn.onclick = () => {
+      if (video.paused) {
+        video.play();
+        playBtn.textContent = "Pause";
+      } else {
+        video.pause();
+        playBtn.textContent = "Play";
+      }
+    };
+
+    // SALTAR 5 segundos
+    skipBtn.onclick = () => {
+      video.currentTime += 5;
+    };
+
+    // BUCLE
+    loopBtn.onclick = () => {
+      video.loop = !video.loop;
+      loopBtn.textContent = video.loop ? "Loop On" : "Loop Off";
+    };
+  </script>
+</body>
+</html>

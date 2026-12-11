@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Acerca de</title>
+</head>
+<body>
+  <header>
+    <h1>Acerca de LibroMundo</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <h2>Contenido de esta página</h2>
+    <ul>
+      <li><a href="#proyecto">El proyecto</a></li>
+      <li><a href="#tablas">Etiquetas de tablas</a></li>
+      <li><a href="#formularios">Etiquetas de formularios</a></li>
+      <li><a href="#multimedia">Etiquetas multimedia</a></li>
+      <li><a href="#semanticas">¿Por qué etiquetas semánticas?</a></li>
+      <li><a href="#archivos">Archivos del sitio</a></li>
+    </ul>
+
+    <h2 id="proyecto">El proyecto</h2>
+    <p>
+      LibroMundo es un sitio de práctica creado a partir de tres laboratorios de HTML:
+      <em>Creación de una tabla HTML para la venta de libros</em>,
+      <em>Insertar un clip de vídeo y audio</em> y
+      <em>Creación y exploración de formularios HTML</em>.
+      No usa CSS: todo el aspecto proviene de los estilos predeterminados del navegador.
+    </p>
+
+    <h2 id="tablas">Etiquetas de tablas</h2>
+    <p>Practicadas en la página de <a href="table.html">ventas</a>.</p>
+    <table border="1" cellpadding="4">
+      <caption>Etiquetas de tablas</caption>
+      <thead>
+        <tr><th>Etiqueta</th><th>Función</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>&lt;table&gt;</code></td><td>Define la tabla.</td></tr>
+        <tr><td><code>&lt;tr&gt;</code></td><td>Fila de la tabla.</td></tr>
+        <tr><td><code>&lt;td&gt;</code></td><td>Celda de datos.</td></tr>
+        <tr><td><code>&lt;th&gt;</code></td><td>Celda de encabezado, en negrita y centrada por defecto.</td></tr>
+        <tr><td><code>&lt;thead&gt;</code></td><td>Agrupa el encabezado.</td></tr>
+        <tr><td><code>&lt;tbody&gt;</code></td><td>Agrupa el cuerpo.</td></tr>
+        <tr><td><code>&lt;tfoot&gt;</code></td><td>Agrupa el pie, útil para resúmenes como totales.</td></tr>
+        <tr><td><code>colspan</code></td><td>Hace que una celda ocupe varias columnas.</td></tr>
+        <tr><td><code>&lt;caption&gt;</code></td><td>Título de la tabla; debe ser hijo directo de <code>&lt;table&gt;</code>.</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="formularios">Etiquetas de formularios</h2>
+    <p>Practicadas en el <a href="form.html">formulario de contacto</a>.</p>
+    <ol>
+      <li><code>&lt;form&gt;</code>: con <code>action</code> (a dónde se envían los datos) y <code>method</code> (cómo).</li>
+      <li><code>&lt;label&gt;</code>: describe cada campo y se enlaza con su <code>id</code> mediante <code>for</code>.</li>
+      <li><code>&lt;input&gt;</code>: tipos <code>text</code>, <code>number</code>, <code>date</code>, <code>color</code>,
+          <code>range</code>, <code>file</code> y <code>password</code>.</li>
+      <li><code>&lt;textarea&gt;</code>: texto de varias líneas.</li>
+      <li><code>&lt;button type="submit"&gt;</code>: envía el formulario.</li>
+      <li>JavaScript: <code>preventDefault()</code>, <code>FormData</code> y <code>console.log()</code> para leer los datos.</li>
+    </ol>
+
+    <h2 id="multimedia">Etiquetas multimedia</h2>
+    <p>
+      Practicadas en <a href="video_basic.html">video básico</a>,
+      <a href="video_adv.html">video avanzado</a>,
+      <a href="video_super_adv.html">reproductor personalizado</a> y
+      <a href="audio.html">audio</a>.
+    </p>
+    <ul>
+      <li><code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code>: incrustan reproductores.</li>
+      <li><code>src</code>: ruta del archivo.</li>
+      <li><code>width</code>: ancho del vídeo.</li>
+      <li><code>controls</code>: añade la interfaz nativa de reproducción.</li>
+      <li><code>poster</code>: imagen que se muestra antes de reproducir.</li>
+      <li><code>&lt;source&gt;</code>: varios formatos para garantizar compatibilidad.</li>
+      <li><code>&lt;track&gt;</code>: subtítulos y descripciones (archivos VTT).</li>
+      <li>Texto alternativo: se muestra si el navegador no es compatible.</li>
+    </ul>
+
+    <h2 id="semanticas">¿Por qué etiquetas semánticas?</h2>
+    <p>
+      Etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+      <code>&lt;thead&gt;</code> y <code>&lt;footer&gt;</code> describen el <em>significado</em> del contenido.
+      Mejoran la accesibilidad (lectores de pantalla) y la claridad del código, aunque
+      normalmente no cambian el aspecto de la página.
+    </p>
+
+    <h2 id="archivos">Archivos del sitio</h2>
+    <table border="1" cellpadding="4">
+      <caption>Páginas de LibroMundo</caption>
+      <thead>
+        <tr><th>Archivo</th><th>Contenido</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="index.html">index.html</a></td><td>Página de inicio</td></tr>
+        <tr><td><a href="about.html">about.html</a></td><td>Esta página</td></tr>
+        <tr><td><a href="form.html">form.html</a></td><td>Formulario con JavaScript</td></tr>
+        <tr><td><a href="table.html">table.html</a></td><td>Tablas y ordenación</td></tr>
+        <tr><td><a href="video_basic.html">video_basic.html</a></td><td>Vídeo básico</td></tr>
+        <tr><td><a href="video_adv.html">video_adv.html</a></td><td>Vídeo con subtítulos</td></tr>
+        <tr><td><a href="video_super_adv.html">video_super_adv.html</a></td><td>Reproductor personalizado</td></tr>
+        <tr><td><a href="audio.html">audio.html</a></td><td>Reproductor de audio</td></tr>
+      </tbody>
+    </table>
+
+    <p><a href="#">⬆ Volver arriba</a></p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><a href="index.html">Volver al inicio</a></p>
+    <p><small>LibroMundo.</small></p>
+  </footer>
+</body>
+</html>

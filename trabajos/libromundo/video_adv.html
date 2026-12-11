@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Video avanzado</title>
+</head>
+<body>
+  <header>
+    <h1>Video HTML5 avanzado</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>
+      Este vídeo tiene una imagen de portada (<code>poster</code>), dos formatos
+      (MP4 y WebM) y subtítulos en dos idiomas. Abre el menú del reproductor
+      (los tres puntos o “»”) para elegir <em>Subtítulos</em>.
+    </p>
+
+    <video width="320" controls poster="beagle_swim_thumb.png">
+      <source src="html.mp4" type="video/mp4">
+      <source src="asuka_swimming.webm" type="video/webm">
+      <track src="beagle_swim_en.vtt" kind="subtitles" srclang="en" label="English">
+      <track src="beagle_swim_fr.vtt" kind="subtitles" srclang="fr" label="Français">
+      Tu navegador no admite la etiqueta &lt;video&gt; de HTML5.
+    </video>
+
+    <p>
+      <strong>Importante:</strong> sube todos los archivos del paquete del laboratorio a esta carpeta
+      (los vídeos, la imagen <code>beagle_swim_thumb.png</code> y los archivos VTT);
+      sin los VTT los subtítulos no funcionarán.
+    </p>
+
+    <h2>Explicación</h2>
+    <table border="1" cellpadding="4">
+      <caption>Atributos y etiquetas usados</caption>
+      <thead>
+        <tr><th>Elemento</th><th>Función</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>controls</code></td><td>Añade una interfaz de usuario nativa.</td></tr>
+        <tr><td><code>poster</code></td><td>Muestra una imagen antes de la reproducción.</td></tr>
+        <tr><td><code>&lt;source&gt;</code></td><td>Ofrece varios formatos para garantizar la compatibilidad.</td></tr>
+        <tr><td><code>&lt;track&gt;</code></td><td>Añade subtítulos y descripciones.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Ahora podemos seleccionar subtítulos en dos idiomas: inglés y francés.</p>
+
+    <p>
+      <a href="video_basic.html">← Video básico</a> |
+      <a href="video_super_adv.html">Reproductor personalizado →</a> |
+      <a href="index.html">Inicio</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>LibroMundo.</small></p>
+  </footer>
+</body>
+</html>

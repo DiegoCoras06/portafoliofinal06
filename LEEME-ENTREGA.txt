@@ -1,0 +1,6 @@
+PORTAFOLIO DIEGO CORAS — V4
+Extrae todo el ZIP. Abre index.html o usa Live Server en VS Code.
+Alternativa: desde esta carpeta ejecuta python -m http.server 8000 y abre http://localhost:8000.
+En Proyectos pulsa Tareas del docente. Cada tarjeta tiene una demo que abre la entrega original.
+Las tres tareas se conservan sin cambios en trabajos/. Las portadas son ilustraciones identificativas, no capturas.
+El 3D utiliza Three.js local; requiere WebGL. El formulario de contacto original requiere configurar Formspree para envío directo; sin ello usa correo local. Las consultas GitHub requieren internet.

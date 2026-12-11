@@ -1,0 +1,143 @@
+/* Reseteo y tipografía base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f4f4;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Encabezado y Navegación */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #8b0000; /* Rojo VU meter */
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #1a1a1a;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #8b0000;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #d10000;
+}
+
+/* Contenido Principal */
+main {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+section {
+  flex: 3; /* Ocupa más espacio */
+}
+
+h2 {
+  color: #1a1a1a;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Aside (Barra lateral) */
+aside {
+  flex: 1; /* Ocupa menos espacio */
+  background: #eaeaea;
+  padding: 20px;
+  border-left: 4px solid #8b0000;
+}
+
+aside h3 {
+  margin-bottom: 10px;
+  color: #8b0000;
+}
+
+/* Imágenes y Figuras */
+figure {
+  margin: 20px 0;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra profesional */
+}
+
+figcaption {
+  font-style: italic;
+  color: #666;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+/* Artículos del Journal */
+article {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+article h3 {
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+article time {
+  font-size: 0.85rem;
+  color: #888;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #ccc;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Galería Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}

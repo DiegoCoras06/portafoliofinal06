@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Ventas de libros</title>
+</head>
+<body>
+  <header>
+    <h1>Ventas de libros</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>Esta página recorre, paso a paso, la construcción de una tabla HTML.</p>
+    <ul>
+      <li><a href="#paso1">Paso 1: estructura básica</a></li>
+      <li><a href="#paso2">Paso 2: encabezados con &lt;th&gt;</a></li>
+      <li><a href="#paso3">Paso 3: &lt;thead&gt; y &lt;tbody&gt;</a></li>
+      <li><a href="#paso4">Paso 4: pie con &lt;tfoot&gt;</a></li>
+      <li><a href="#paso5">Paso 5: título con &lt;caption&gt;</a></li>
+      <li><a href="#tabla-ordenable">Paso 6: tabla ordenable con JavaScript</a></li>
+    </ul>
+
+    <hr>
+    <h2 id="paso1">Paso 1: estructura básica de una tabla</h2>
+    <p>Solo con <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code> y <code>&lt;td&gt;</code>. Todas las filas parecen iguales.</p>
+    <table>
+      <tr>
+        <td>Book Title</td>
+        <td>Author</td>
+        <td>Price</td>
+      </tr>
+      <tr>
+        <td>The Great Gatsby</td>
+        <td>F. Scott Fitzgerald</td>
+        <td>£10.99</td>
+      </tr>
+    </table>
+
+    <h2 id="paso2">Paso 2: encabezado con &lt;th&gt;</h2>
+    <p>La primera fila ahora destaca como títulos de columna (negrita y centrado por defecto).</p>
+    <table>
+      <tr>
+        <th>Book Title</th>
+        <th>Author</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>The Great Gatsby</td>
+        <td>F. Scott Fitzgerald</td>
+        <td>£10.99</td>
+      </tr>
+    </table>
+
+    <h2 id="paso3">Paso 3: etiquetas semánticas &lt;thead&gt; y &lt;tbody&gt;</h2>
+    <p>Se ven igual, pero estructuran la tabla para mejorar accesibilidad y claridad.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Book Title</th>
+          <th>Author</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Great Gatsby</td>
+          <td>F. Scott Fitzgerald</td>
+          <td>£10.99</td>
+        </tr>
+        <tr>
+          <td>1984</td>
+          <td>George Orwell</td>
+          <td>£8.99</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="paso4">Paso 4: pie de tabla con &lt;tfoot&gt;</h2>
+    <p>Una fila de resumen con el total. La celda “Total” usa <code>colspan="2"</code> para ocupar dos columnas.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Book Title</th>
+          <th>Author</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Great Gatsby</td>
+          <td>F. Scott Fitzgerald</td>
+          <td>£10.99</td>
+        </tr>
+        <tr>
+          <td>1984</td>
+          <td>George Orwell</td>
+          <td>£8.99</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">Total</td>
+          <td>£19.98</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <h2 id="paso5">Paso 5: título de la tabla con &lt;caption&gt;</h2>
+    <p>El <code>&lt;caption&gt;</code> va dentro de <code>&lt;table&gt;</code> y describe la tabla.</p>
+    <table>
+      <caption>Table 1: Book sales figures (Cifras de ventas de libros)</caption>
+      <thead>
+        <tr>
+          <th>Book Title</th>
+          <th>Author</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Great Gatsby</td>
+          <td>F. Scott Fitzgerald</td>
+          <td>£10.99</td>
+        </tr>
+        <tr>
+          <td>1984</td>
+          <td>George Orwell</td>
+          <td>£8.99</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">Total</td>
+          <td>£19.98</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <hr>
+    <h2>Paso 6 (ampliación): ordenar columnas con JavaScript</h2>
+    <p>
+      <strong>Prueba esto:</strong> haz clic en los encabezados <em>Book Title</em>, <em>Author</em> o <em>Price</em>.
+      Un primer clic ordena de forma ascendente y un segundo clic, de forma descendente.
+      La columna de precios se ordena numéricamente y las demás alfabéticamente.
+    </p>
+
+    <table id="tabla-ordenable">
+      <caption>Table 1: Book Sales Figures (haz clic en los encabezados)</caption>
+      <thead>
+        <tr>
+          <th title="Haz clic para ordenar">Book Title</th>
+          <th title="Haz clic para ordenar">Author</th>
+          <th title="Haz clic para ordenar">Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The C Programming Language</td>
+          <td>Dennis Ritchie &amp; Brian Kernighan</td>
+          <td>£12.99</td>
+        </tr>
+        <tr>
+          <td>The C++ Programming Language</td>
+          <td>Bjarne Stroustrup</td>
+          <td>£15.99</td>
+        </tr>
+        <tr>
+          <td>Build AI-Enhanced Audio Plugins</td>
+          <td>Matthew Yee-King</td>
+          <td>£24.99</td>
+        </tr>
+        <tr>
+          <td>Weaving the Web</td>
+          <td>Tim Berners-Lee</td>
+          <td>£14.50</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">Total</td>
+          <td>£68.47</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <h3>¿Cómo funciona?</h3>
+    <p>Es manipulación del DOM en respuesta a eventos. La lógica es:</p>
+    <ol>
+      <li>El usuario hace clic en una etiqueta <code>&lt;th&gt;</code>.</li>
+      <li>Se obtienen todas las filas <code>&lt;tr&gt;</code> del <code>&lt;tbody&gt;</code> y se ordenan: numéricamente (columna de precios) o como texto (el resto).</li>
+      <li>Se vacía el contenido del <code>&lt;tbody&gt;</code>.</li>
+      <li>Se reinserta la lista de filas ya ordenada.</li>
+    </ol>
+    <p>Reto: intenta identificar en qué parte del código del final de esta página ocurre cada una de estas acciones.</p>
+
+    <p>
+      <a href="index.html">Volver al inicio</a> |
+      <a href="form.html">Ir al formulario</a> |
+      <a href="#">⬆ Volver arriba</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>© 2026 LibroMundo.</small></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const table = document.getElementById('tabla-ordenable');
+      const headers = table.querySelectorAll('th');
+      const tbody = table.querySelector('tbody');
+      const direccion = {}; // recuerda el orden de cada columna
+
+      headers.forEach((header, index) => {
+        header.addEventListener('click', () => {
+          // 1. Se obtienen las filas del tbody
+          const rows = Array.from(tbody.querySelectorAll('tr'));
+          const isPriceColumn = index === 2; // Price es la 3.ª columna
+          direccion[index] = direccion[index] === 'asc' ? 'desc' : 'asc';
+          const factor = direccion[index] === 'asc' ? 1 : -1;
+
+          // 2. Se ordenan: número (precio) o texto (resto)
+          const sortedRows = rows.sort((a, b) => {
+            const aText = a.children[index].textContent.trim();
+            const bText = b.children[index].textContent.trim();
+            if (isPriceColumn) {
+              const aNum = parseFloat(aText.replace(/[^0-9.]/g, ''));
+              const bNum = parseFloat(bText.replace(/[^0-9.]/g, ''));
+              return (aNum - bNum) * factor;
+            }
+            return aText.localeCompare(bText) * factor;
+          });
+
+          // 3. Se vacía el tbody
+          tbody.innerHTML = '';
+          // 4. Se reinsertan las filas ordenadas
+          sortedRows.forEach(row => tbody.appendChild(row));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

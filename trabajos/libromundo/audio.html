@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Audio</title>
+</head>
+<body>
+  <header>
+    <h1>Audio en HTML5</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>
+      El laboratorio se titula “Insertar un clip de vídeo <em>y audio</em>”. El audio funciona igual que el vídeo,
+      con la etiqueta <code>&lt;audio&gt;</code>. Esta melodía de ejemplo (<code>musica.wav</code>) viene incluida en el sitio.
+    </p>
+
+    <h2>Reproductor sencillo</h2>
+    <audio src="musica.wav" controls>
+      Tu navegador no admite la etiqueta &lt;audio&gt; de HTML5.
+    </audio>
+
+    <h2>Con varios formatos</h2>
+    <audio controls>
+      <source src="musica.mp3" type="audio/mpeg">
+      <source src="musica.wav" type="audio/wav">
+      Tu navegador no admite la etiqueta &lt;audio&gt; de HTML5.
+    </audio>
+    <p><small>(El navegador usa el primer formato que pueda reproducir; el MP3 es opcional.)</small></p>
+
+    <h2>Código</h2>
+    <pre>&lt;audio src="musica.wav" controls&gt;
+  Tu navegador no admite la etiqueta audio.
+&lt;/audio&gt;</pre>
+
+    <p>
+      <a href="video_super_adv.html"> Reproductor personalizado</a> |
+      <a href="index.html">Inicio</a> |
+      <a href="about.html#multimedia">Etiquetas multimedia</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>LibroMundo.</small></p>
+  </footer>
+</body>
+</html>

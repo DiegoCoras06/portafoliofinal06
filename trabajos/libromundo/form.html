@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Formulario de contacto</title>
+</head>
+<body>
+  <header>
+    <h1>Formulario de contacto</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>
+      Completa el formulario y pulsa <strong>Enviar</strong>. Los datos no se mandan a ningún servidor:
+      JavaScript los intercepta y los muestra debajo del formulario y también en la
+      <em>consola</em> del navegador (abre las herramientas de desarrollo con F12 → pestaña “Consola”).
+    </p>
+
+    <form id="contacto" action="/submit" method="post">
+      <fieldset>
+        <legend>Tus datos</legend>
+
+        <label for="fullName">Nombre completo (Full Name):</label><br>
+        <input type="text" id="fullName" name="fullName"><br><br>
+
+        <label for="age">Edad (Age):</label><br>
+        <input type="number" id="age" name="age" min="0" max="120"><br><br>
+
+        <label for="dob">Fecha de nacimiento (Date of Birth):</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="color">Color favorito (Favourite Colour):</label><br>
+        <input type="color" id="color" name="color"><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tu opinión</legend>
+
+        <label for="rangeDemo">Nivel de satisfacción (1–10):</label><br>
+        <input type="range" id="rangeDemo" name="rangeDemo" min="1" max="10"><br><br>
+
+        <label for="comments">Comentarios (Comments):</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Archivos y seguridad</legend>
+
+        <label for="fileUpload">Cargar archivo (Upload File):</label><br>
+        <input type="file" id="fileUpload" name="fileUpload"><br><br>
+
+        <label for="password">Contraseña (Password):</label><br>
+        <input type="password" id="password" name="password"><br><br>
+      </fieldset>
+
+      <br>
+      <button type="submit">Enviar (Submit)</button>
+    </form>
+
+    <hr>
+    <h2>Datos recibidos</h2>
+    <pre id="resultado">Aún no se ha enviado nada.</pre>
+
+    <hr>
+    <h2>Guía de los campos</h2>
+    <table border="1" cellpadding="4">
+      <caption>Tipos de campos de entrada usados</caption>
+      <thead>
+        <tr><th>Campo</th><th>Etiqueta HTML</th><th>Útil para</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nombre completo</td><td><code>input type="text"</code></td><td>Texto corto de una línea</td></tr>
+        <tr><td>Edad</td><td><code>input type="number"</code></td><td>Números con mínimo y máximo</td></tr>
+        <tr><td>Fecha de nacimiento</td><td><code>input type="date"</code></td><td>Fechas con selector de calendario</td></tr>
+        <tr><td>Color favorito</td><td><code>input type="color"</code></td><td>Elegir un color</td></tr>
+        <tr><td>Satisfacción</td><td><code>input type="range"</code></td><td>Valores dentro de un rango (barra deslizante)</td></tr>
+        <tr><td>Carga de archivos</td><td><code>input type="file"</code></td><td>Adjuntar documentos o imágenes</td></tr>
+        <tr><td>Contraseña</td><td><code>input type="password"</code></td><td>Ocultar los caracteres escritos</td></tr>
+        <tr><td>Comentarios</td><td><code>textarea</code></td><td>Texto de varias líneas</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Para reflexionar</h2>
+    <ul>
+      <li>¿Por qué son importantes los formularios para la interacción con el usuario?</li>
+      <li>¿Qué tipos de campos de entrada son más útiles para los distintos escenarios?</li>
+      <li>¿Cómo mejora JavaScript la funcionalidad de los formularios?</li>
+    </ul>
+
+    <h2>¿Cómo funciona el código?</h2>
+    <ul>
+      <li><code>action="/submit"</code>: normalmente apunta a un punto final del servidor; aquí es solo un marcador.</li>
+      <li><code>method="post"</code>: indica que los datos se enviarán en el cuerpo de la petición.</li>
+      <li><code>event.preventDefault()</code>: detiene el envío normal para interceptar los datos.</li>
+      <li><code>new FormData(event.target)</code>: recoge todos los campos del formulario.</li>
+      <li><code>console.log()</code>: muestra nombre y valor de cada campo en la consola.</li>
+    </ul>
+
+    <p>
+      <a href="index.html">Volver al inicio</a> |
+      <a href="table.html">Ver ventas</a> |
+      <a href="#">⬆ Volver arriba</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>© 2026 LibroMundo.</small></p>
+  </footer>
+
+  <script>
+    document.querySelector('form').addEventListener('submit', function (event) {
+      event.preventDefault(); // Detiene el envío normal del formulario
+      const formData = new FormData(event.target);
+      let texto = '';
+      for (let [name, value] of formData.entries()) {
+        console.log(`${name}: ${value}`);
+        if (value instanceof File) {
+          value = value.name ? value.name : '(sin archivo)';
+        }
+        if (name === 'password') {
+          value = '*'.repeat(String(value).length) + ' (oculta)';
+        }
+        texto += `${name}: ${value}\n`;
+      }
+      document.getElementById('resultado').textContent = texto;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Diego Coras · Portafolio | Ingeniería de Sistemas · UNSCH</title>
+    <meta name="description" content="Portafolio de Diego Alejandro Coras Bendaño, estudiante de Ingeniería de Sistemas en la UNSCH, Ayacucho. Desarrollo full-stack con React, TypeScript y Python."/>
+    <meta name="author" content="Diego Alejandro Coras Bendaño"/>
+    <meta name="theme-color" content="#0a0e1d"/>
+
+    <!-- Compartir (WhatsApp, LinkedIn, X) -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Diego Coras · Portafolio"/>
+    <meta property="og:description" content="Ingeniería de Sistemas · UNSCH. Full-stack con React, TypeScript y Python."/>
+    <meta property="og:image" content="assets/og-image.png"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:locale" content="es_PE"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Diego Coras · Portafolio"/>
+    <meta name="twitter:image" content="assets/og-image.png"/>
+
+    <link rel="icon" href="assets/logo-personal.png" type="image/png"/>
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
+    <link rel="manifest" href="manifest.webmanifest"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="./style.css"/>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Diego Alejandro Coras Bendaño","email":"diego.coras.27@unsch.edu.pe","url":"https://github.com/DiegoCoras06","jobTitle":"Estudiante de Ingeniería de Sistemas","alumniOf":"Universidad Nacional de San Cristóbal de Huamanga","address":{"@type":"PostalAddress","addressLocality":"Ayacucho","addressCountry":"PE"},"sameAs":["https://github.com/DiegoCoras06"]}
+    </script>
+    <script src="vendor/three.min.js" defer></script>
+    <script src="./data.js" defer></script>
+    <script src="./i18n.js" defer></script>
+    <script src="./script.js" defer></script>
+    <script src="./lab.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#about-me" data-i18n="skip">Saltar al contenido</a>
+    <div id="progress" aria-hidden="true"></div>
+    <div id="cursor-halo" aria-hidden="true"></div>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="aurora" aria-hidden="true"></div>
+
+    <!-- Barra de navegación -->
+    <nav aria-label="Principal">
+      <div id="home">
+        <div class="profile_name">
+          Diego Coras
+          <div class="contact_info">
+            <img src="html_finalprojimages/pin.svg" alt="" width="14" height="14"/>
+            Ayacucho, Perú · UNSCH
+          </div>
+          <div class="contact_info">
+            <img src="html_finalprojimages/github.svg" alt="" width="14" height="14"/>
+            <a href="https://github.com/DiegoCoras06" target="_blank" rel="noopener">github.com/DiegoCoras06</a>
+          </div>
+        </div>
+        <div class="topdiv">
+          <a class="topmenu" href="#about-me" data-i18n="nav.about">Sobre mí</a>
+          <a class="topmenu" href="#skills" data-i18n="nav.skills">Habilidades</a>
+          <a class="topmenu" href="#journey" data-i18n="nav.journey">Trayectoria</a>
+          <a class="topmenu" href="#projects" data-i18n="nav.projects">Proyectos</a>
+          <a class="topmenu" href="#now" data-i18n="nav.now">Ahora</a>
+          <a class="topmenu" href="#recommendations" data-i18n="nav.recs">Recomendaciones</a>
+          <a class="topmenu" href="#contact" data-i18n="nav.contact">Contacto</a>
+        </div>
+        <div class="tools">
+          <button class="tool" id="btn-palette" type="button" data-i18n-attr="aria-label:cmd.open" aria-label="Paleta de comandos">⌘K</button>
+          <button class="tool" id="btn-theme" type="button" data-i18n-attr="aria-label:theme.toggle" aria-label="Cambiar tema">☾</button>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+    <!-- Sobre mí -->
+    <section id="about-me" class="container">
+      <div class="about-text glass">
+        <p class="kicker"><span class="dot"></span> <span data-i18n="hero.kicker">Ingeniería de Sistemas · UNSCH</span></p>
+        <h1>
+          <span data-i18n="hero.hi">¡Hola, soy Diego!</span> <img src="assets/logo-personal.png" class="personal-logo" width="64" height="64" alt="Logotipo personal de Diego"/>
+        </h1>
+        <div class="terminal" role="img" aria-label="Terminal">
+          <div class="term-bar"><i></i><i></i><i></i><span>diego@unsch:~</span></div>
+          <pre id="term" aria-live="off"></pre>
+        </div>
+        <p data-i18n="hero.p">
+          Estudiante de Ingeniería de Sistemas en Ayacucho. Construyo aplicaciones web y móviles con React, TypeScript y Python.
+        </p>
+        <div class="chips">
+          <span>React</span><span>TypeScript</span><span>FastAPI</span><span>Ayacucho</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#projects" data-i18n="hero.projects">Ver proyectos</a>
+          <a class="btn ghost" id="cv-link" href="assets/Diego_Coras_CV_ES.pdf" download data-i18n="hero.cv">Descargar currículum</a>
+          <a class="btn ghost" href="#contact" data-i18n="hero.contact">Contáctame</a>
+        </div>
+      </div>
+      <div class="portrait tilt" data-tilt="14">
+        <div class="orb">
+          <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+          <picture>
+            <source srcset="assets/diego.webp" type="image/webp"/>
+            <img src="assets/diego.jpg" class="profile_image photo" width="240" height="320" alt="Foto de Diego Coras" data-i18n-attr="alt:hero.photo" fetchpriority="high"/>
+          </picture>
+          <span class="float-chip c1">TS</span>
+          <span class="float-chip c2">React</span>
+          <span class="float-chip c3">Py</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills">
+      <h2 data-i18n="skills.h">Habilidades</h2>
+      <div class="sphere-wrap">
+        <canvas id="sphere" width="520" height="520" role="img" data-i18n-attr="aria-label:sphere.label" aria-label="Esfera 3D de habilidades"></canvas>
+        <p class="hint" data-i18n="skills.hint">Arrastra la esfera para girarla</p>
+      </div>
+      <div class="all_skills">
+        <div class="skill"><img src="html_finalprojimages/html5.png" alt="HTML5" width="68" height="68" loading="lazy"/><h6>HTML</h6><p data-i18n="skills.html">Estructura semántica</p></div>
+        <div class="skill"><img src="html_finalprojimages/CSS3.png" alt="CSS3" width="68" height="68" loading="lazy"/><h6>CSS</h6><p data-i18n="skills.css">Flexbox y Grid</p></div>
+        <div class="skill"><img src="html_finalprojimages/js.jpeg" alt="JavaScript" width="68" height="68" loading="lazy"/><h6>JavaScript</h6><p data-i18n="skills.js">Interactividad web</p></div>
+        <div class="skill"><img src="html_finalprojimages/ts.svg" alt="TypeScript" width="68" height="68" loading="lazy"/><h6>TypeScript</h6><p data-i18n="skills.ts">Tipado y genéricos</p></div>
+        <div class="skill"><img src="html_finalprojimages/react.png" alt="React" width="68" height="68" loading="lazy"/><h6>React</h6><p data-i18n="skills.react">Funciones de estado y reductores</p></div>
+        <div class="skill"><img src="html_finalprojimages/node.png" alt="Node.js" width="68" height="68" loading="lazy"/><h6>Node.js</h6><p data-i18n="skills.node">Vite y npm</p></div>
+        <div class="skill"><img src="html_finalprojimages/python.svg" alt="Python" width="68" height="68" loading="lazy"/><h6>Python</h6><p data-i18n="skills.py">FastAPI y scikit-learn</p></div>
+        <div class="skill"><img src="html_finalprojimages/sql.svg" alt="SQL" width="68" height="68" loading="lazy"/><h6>SQL</h6><p data-i18n="skills.sql">PostgreSQL</p></div>
+        <div class="skill"><img src="html_finalprojimages/tailwind.svg" alt="Tailwind CSS" width="68" height="68" loading="lazy"/><h6>Tailwind</h6><p data-i18n="skills.tw">Interfaces rápidas</p></div>
+        <div class="skill"><img src="html_finalprojimages/git.svg" alt="Git y GitHub" width="68" height="68" loading="lazy"/><h6>Git</h6><p data-i18n="skills.git">GitHub y Netlify</p></div>
+      </div>
+    </section>
+
+    <!-- Trayectoria -->
+    <section id="journey">
+      <h2 data-i18n="journey.h">Trayectoria y formación</h2>
+      <ol class="timeline" id="timeline"></ol>
+      <h3 class="sub" data-i18n="certs.h">Certificaciones y cursos</h3>
+      <div id="certs" class="certs"></div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="projects" id="projects">
+      <h2 data-i18n="projects.h">Proyectos</h2>
+      <div class="academic-intro"><div><span class="lab-label" data-i18n="lab.label">LABORATORIO / EVIDENCIAS</span><h3 data-i18n="lab.title">Del código a la experiencia.</h3><p data-i18n="lab.desc">Tres trabajos del docente, integrados con sus páginas y recursos originales. Explora cada entrega directamente.</p><a class="btn" href="#filters" id="academic-jump" data-i18n="lab.cta">Explorar las 3 tareas</a></div><div class="lab-scene"><canvas id="lab-canvas" aria-hidden="true"></canvas><span class="lab-orbit-label">HTML · CSS · MULTIMEDIA</span><button type="button" class="mini" id="lab-rotate" data-i18n="lab.rotate">Girar 3D</button></div></div>
+      <div class="filters" id="filters" role="group" aria-label="Filtros">
+        <button type="button" class="chip-btn active" data-filter="all" data-i18n="filter.all">Todos</button>
+        <button type="button" class="chip-btn" data-filter="academico" data-i18n="filter.academico">Tareas del docente</button>
+        <button type="button" class="chip-btn" data-filter="web" data-i18n="filter.web">Web</button>
+        <button type="button" class="chip-btn" data-filter="movil" data-i18n="filter.movil">Móvil</button>
+        <button type="button" class="chip-btn" data-filter="ia" data-i18n="filter.ia">IA</button>
+        <button type="button" class="chip-btn" data-filter="datos" data-i18n="filter.datos">Datos</button>
+      </div>
+      <div id="projects-container" class="projects-container"></div>
+    </section>
+
+    <!-- Ahora + GitHub -->
+    <section id="now">
+      <h2 data-i18n="now.h">Ahora</h2>
+      <div class="now-grid">
+        <div class="now-card glass"><span class="badge" data-i18n="now.1t">Construyendo</span><p data-i18n="now.1d"></p></div>
+        <div class="now-card glass"><span class="badge b2" data-i18n="now.2t">Escribiendo</span><p data-i18n="now.2d"></p></div>
+        <div class="now-card glass"><span class="badge b3" data-i18n="now.3t">Aprendiendo</span><p data-i18n="now.3d"></p></div>
+      </div>
+      <h3 class="sub" data-i18n="gh.h">GitHub en vivo</h3>
+      <div class="gh glass" id="gh"><p class="muted" data-i18n="gh.loading">Cargando datos de GitHub…</p></div>
+    </section>
+
+    <!-- Recomendaciones -->
+    <section id="recommendations">
+      <h2 data-i18n="recs.h">Recomendaciones</h2>
+      <div class="all_recommendations" id="all_recommendations"></div>
+    </section>
+
+    <!-- Formulario de recomendación -->
+    <section id="recommend">
+      <div class="flex_center">
+        <fieldset>
+          <legend class="introduction" data-i18n="recs.form">Deja una recomendación</legend>
+          <input type="text" id="new_name" maxlength="60" data-i18n-attr="placeholder:recs.name;aria-label:recs.name" placeholder="Nombre (opcional)" aria-label="Nombre (opcional)"/>
+          <textarea id="new_recommendation" rows="5" maxlength="600" data-i18n-attr="placeholder:recs.msg;aria-label:recs.msg" placeholder="Mensaje" aria-label="Mensaje"></textarea>
+          <div class="flex_center">
+            <button id="recommend_btn" type="button" onclick="addRecommendation()" data-i18n="recs.send">Enviar</button>
+          </div>
+          <p class="muted small center" data-i18n="recs.note"></p>
+        </fieldset>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact">
+      <h2 data-i18n="contact.h">Contacto</h2>
+      <div class="contact-grid">
+        <div class="glass contact-info">
+          <p data-i18n="contact.p">¿Prácticas, trabajo remoto o un proyecto? Escríbeme.</p>
+          <p><a class="mail" href="mailto:diego.coras.27@unsch.edu.pe">diego.coras.27@unsch.edu.pe</a></p>
+          <p><a href="https://github.com/DiegoCoras06" target="_blank" rel="noopener">github.com/DiegoCoras06</a></p>
+        </div>
+        <form id="contact-form" class="glass" novalidate>
+          <label class="sr-only" for="c_name" data-i18n="contact.name">Tu nombre</label>
+          <input id="c_name" name="name" type="text" required maxlength="80" autocomplete="name" data-i18n-attr="placeholder:contact.name" placeholder="Tu nombre"/>
+          <label class="sr-only" for="c_email" data-i18n="contact.email">Tu correo</label>
+          <input id="c_email" name="email" type="email" required maxlength="120" autocomplete="email" data-i18n-attr="placeholder:contact.email" placeholder="Tu correo"/>
+          <label class="sr-only" for="c_msg" data-i18n="contact.msg">Tu mensaje</label>
+          <textarea id="c_msg" name="message" rows="5" required maxlength="1500" data-i18n-attr="placeholder:contact.msg" placeholder="Tu mensaje"></textarea>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true"/>
+          <button type="submit" id="c_send" data-i18n="contact.send">Enviar mensaje</button>
+          <p id="c_status" class="muted small" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    </main>
+
+    <footer data-i18n="footer">© 2026 Diego Alejandro Coras Bendaño · Hecho en Ayacucho · v5</footer>
+
+    <div class="iconbutton">
+      <a href="#home" data-i18n-attr="aria-label:top" aria-label="Volver al inicio">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63" height="63" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Modal de proyecto -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+      <div class="modal-box glass">
+        <button type="button" class="modal-x" id="m-close" data-i18n-attr="aria-label:modal.close" aria-label="Cerrar">✕</button>
+        <img id="m-img" alt="" width="640" height="400"/>
+        <div class="modal-body">
+          <h3 id="m-title"></h3>
+          <div class="chips" id="m-stack"></div>
+          <dl>
+            <dt data-i18n="modal.problem">Problema</dt><dd id="m-problem"></dd>
+            <dt data-i18n="modal.solution">Solución</dt><dd id="m-solution"></dd>
+            <dt data-i18n="modal.result">Resultado</dt><dd id="m-result"></dd>
+          </dl>
+          <div class="cta" id="m-links"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Paleta de comandos Ctrl+K -->
+    <div class="modal cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Paleta de comandos" hidden>
+      <div class="cmd-box glass">
+        <input id="cmd-input" type="text" autocomplete="off" data-i18n-attr="placeholder:cmd.ph" placeholder="Escribe un comando o sección…" aria-label="Comando"/>
+        <ul id="cmd-list" role="listbox"></ul>
+        <p class="muted small" data-i18n="cmd.hint">↑↓ moverse · Enter ir · Esc cerrar</p>
+      </div>
+    </div>
+
+    <div class="popup flex_center" id="popup" role="dialog" aria-live="polite">
+      <div>
+        <div class="check">✓</div>
+        <h3 id="popup-msg" data-i18n="recs.thanks">¡Gracias! Tu recomendación se guardó correctamente.</h3>
+        <button type="button" onclick="showPopup(false)" data-i18n="recs.ok">Ok</button>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

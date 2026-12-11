@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibroMundo - Inicio</title>
+</head>
+<body>
+
+    <header>
+        <h1>LibroMundo</h1>
+        <p>
+            <em>La librería digital donde los libros, el vídeo y el audio se encuentran.</em>
+        </p>
+
+        <nav aria-label="Navegación principal">
+            <a href="index.html">Inicio</a> |
+            <a href="about.html">Acerca de</a> |
+            <a href="form.html">Formulario</a> |
+            <a href="table.html">Ventas</a> |
+            <a href="video_basic.html">Vídeo básico</a> |
+            <a href="video_adv.html">Vídeo avanzado</a> |
+            <a href="video_super_adv.html">Reproductor personalizado</a> |
+            <a href="audio.html">Audio</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2 id="bienvenida">Bienvenido a LibroMundo</h2>
+
+            <p>
+                Este sitio web está construido <strong>únicamente con HTML</strong>,
+                sin CSS, y reúne los contenidos practicados en tres laboratorios de
+                Desarrollo Web: <strong>tablas, formularios y contenido multimedia
+                (vídeo y audio)</strong>. Todo el contenido gira en torno a una
+                librería imaginaria.
+            </p>
+
+            <blockquote>
+                <p>
+                    «Un libro es un sueño que tienes en tus manos».
+                    - <cite>Neil Gaiman</cite>
+                </p>
+            </blockquote>
+        </section>
+
+        <section>
+            <h2 id="indice">¿Qué encontrarás aquí?</h2>
+
+            <ol>
+                <li>
+                    <a href="table.html">Ventas de libros</a>:
+                    tablas con las etiquetas <code>&lt;th&gt;</code>,
+                    <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>,
+                    <code>&lt;tfoot&gt;</code> y <code>&lt;caption&gt;</code>,
+                    además de una tabla que permite ordenar los datos al hacer
+                    clic en los encabezados.
+                </li>
+
+                <li>
+                    <a href="form.html">Formulario de contacto</a>:
+                    campos de texto, número, fecha, color, barra deslizante,
+                    archivo, contraseña y área de texto, con el envío gestionado
+                    mediante JavaScript.
+                </li>
+
+                <li>
+                    <a href="video_basic.html">Vídeo básico</a>:
+                    reproducción de contenido multimedia mediante la etiqueta
+                    <code>&lt;video&gt;</code>.
+                </li>
+
+                <li>
+                    <a href="video_adv.html">Vídeo avanzado</a>:
+                    uso del atributo <code>poster</code>, múltiples etiquetas
+                    <code>&lt;source&gt;</code> y subtítulos en inglés y francés
+                    mediante <code>&lt;track&gt;</code>.
+                </li>
+
+                <li>
+                    <a href="video_super_adv.html">Reproductor personalizado</a>:
+                    botones propios para reproducir, avanzar cinco segundos
+                    y repetir el vídeo.
+                </li>
+
+                <li>
+                    <a href="audio.html">Audio</a>:
+                    reproducción de una melodía de ejemplo mediante la etiqueta
+                    <code>&lt;audio&gt;</code>.
+                </li>
+
+                <li>
+                    <a href="about.html">Acerca de</a>:
+                    resumen de las etiquetas HTML aprendidas durante los
+                    laboratorios.
+                </li>
+            </ol>
+        </section>
+
+        <section>
+            <h2 id="destacados">Libros destacados de la semana</h2>
+
+            <ul>
+                <li>
+                    <strong>The C Programming Language</strong> -
+                    Dennis Ritchie y Brian Kernighan.
+                </li>
+                <li>
+                    <strong>The C++ Programming Language</strong> -
+                    Bjarne Stroustrup.
+                </li>
+                <li>
+                    <strong>Weaving the Web</strong> -
+                    Tim Berners Lee.
+                </li>
+                <li>
+                    <strong>1984</strong> - George Orwell.
+                </li>
+                <li>
+                    <strong>The Great Gatsby</strong> -
+                    F. Scott Fitzgerald.
+                </li>
+            </ul>
+
+            <p>
+                Consulta los precios y ordena los libros en la página de
+                <a href="table.html#tabla-ordenable">ventas</a>.
+            </p>
+        </section>
+
+        <section>
+            <h2 id="curiosidades">Curiosidades</h2>
+
+            <details>
+                <summary>¿Quién inventó la World Wide Web?</summary>
+                <p>
+                    Tim Berners-Lee inventó la World Wide Web. Puedes conocer
+                    más sobre su historia en el libro <em>Weaving the Web</em>,
+                    disponible en nuestra
+                    <a href="table.html">tabla de ventas</a>.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿Por qué usamos etiquetas semánticas?</summary>
+                <p>
+                    Las etiquetas semánticas, como <code>&lt;nav&gt;</code>
+                    y <code>&lt;main&gt;</code>, ayudan a organizar el contenido
+                    y mejoran la accesibilidad y la comprensión del documento.
+                    Consulta más detalles en
+                    <a href="about.html#semanticas">Acerca de</a>.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿Qué es un formulario y para qué sirve?</summary>
+                <p>
+                    Un formulario permite recopilar datos introducidos por
+                    el usuario. Su procesamiento depende de cómo se configure
+                    el envío. Puedes probarlo en el
+                    <a href="form.html">formulario de contacto</a>.
+                </p>
+            </details>
+        </section>
+
+        <p>
+            <a href="#bienvenida">⬆ Volver arriba</a>
+        </p>
+    </main>
+
+    <hr>
+
+    <footer>
+        <nav aria-label="Navegación del pie de página">
+            <a href="index.html">Inicio</a> |
+            <a href="about.html">Acerca de</a> |
+            <a href="form.html">Formulario</a> |
+            <a href="table.html">Ventas</a> |
+            <a href="audio.html">Audio</a>
+        </nav>
+
+        <p>
+            <small>
+                &copy; LibroMundo - Proyecto de laboratorio de Desarrollo Web.
+            </small>
+        </p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>LibroMundo - Video básico</title>
+</head>
+<body>
+  <header>
+    <h1>Video HTML5 básico</h1>
+    <nav>
+      <a href="index.html">Inicio</a> |
+      <a href="about.html">Acerca de</a> |
+      <a href="form.html">Formulario</a> |
+      <a href="table.html">Ventas</a> |
+      <a href="video_basic.html">Video básico</a> |
+      <a href="video_adv.html">Video avanzado</a> |
+      <a href="video_super_adv.html">Reproductor personalizado</a> |
+      <a href="audio.html">Audio</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <p>
+      Incrustar un vídeo es tan sencillo como usar la etiqueta <code>&lt;video&gt;</code>.
+      Aquí se reproduce <code>asuka_running.mp4</code>.
+    </p>
+
+    <video src="html.mp4" width="320" controls>
+      Tu navegador no admite la etiqueta &lt;video&gt; de HTML5.
+    </video>
+
+    <p><em>Consejo: añade el atributo <code>controls</code> si quieres la interfaz nativa de reproducir/pausar.</em></p>
+
+    <p>
+      <strong>Nota:</strong> los archivos de vídeo (<code>asuka_running.mp4</code>, etc.) vienen en el
+      archivo <code>web-dev-videos.zip</code> del laboratorio. Cópialos en esta misma carpeta
+      para que el vídeo se vea.
+    </p>
+
+    <h2>Explicación del código</h2>
+    <ul>
+      <li><code>&lt;video&gt;</code>: incrusta un reproductor de vídeo.</li>
+      <li><code>src</code>: ruta al archivo de vídeo.</li>
+      <li><code>width</code>: establece el ancho del vídeo.</li>
+      <li><code>controls</code>: añade controles de reproducción y otros al reproductor.</li>
+      <li>Texto alternativo: se muestra si el navegador no es compatible.</li>
+    </ul>
+    <p>Los controles variarán según el navegador y el sistema operativo.</p>
+
+    <h2>Siguiente paso</h2>
+    <p>
+      <a href="video_adv.html">Video avanzado: subtítulos y varios formatos →</a><br>
+      <a href="index.html">Volver al inicio</a>
+    </p>
+  </main>
+
+  <hr>
+  <footer>
+    <p><small>© 2026 LibroMundo.</small></p>
+  </footer>
+</body>
+</html>

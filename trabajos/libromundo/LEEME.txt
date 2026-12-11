@@ -1,0 +1,30 @@
+LibroMundo - Sitio web solo HTML (sin CSS)
+==========================================
+
+Cómo usarlo
+-----------
+1. Descomprime el ZIP.
+2. Abre index.html con tu navegador (doble clic).
+
+Páginas
+-------
+- index.html            Inicio
+- about.html            Acerca de (resumen de etiquetas)
+- table.html            Tablas paso a paso + tabla ordenable (JavaScript)
+- form.html             Formulario de contacto + envío con JavaScript
+- video_basic.html      Video básico
+- video_adv.html        Video con poster, varios formatos y subtítulos
+- video_super_adv.html  Reproductor personalizado (JavaScript)
+- audio.html            Reproductor de audio (incluye musica.wav)
+
+Archivos que debes añadir (vienen en web-dev-videos.zip del laboratorio)
+------------------------------------------------------------------------
+Copia estos archivos en la MISMA carpeta que los .html:
+  asuka_running.mp4
+  asuka_swimming.mp4
+  asuka_swimming.webm
+  beagle_swim_thumb.png
+  beagle_swim_en.vtt
+  beagle_swim_fr.vtt
+
+Sin ellos las páginas funcionan, pero los vídeos no se mostrarán.
