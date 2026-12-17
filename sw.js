@@ -1,7 +1,7 @@
 /* Service worker: el portafolio funciona sin conexión */
-const CACHE = "dc-portafolio-v5";
+const CACHE = "dc-portafolio-v6";
 const CORE = [
-  "./", "index.html", "style.css", "script.js", "data.js", "i18n.js", "lab.js", "manifest.webmanifest",
+  "./", "index.html", "style.css", "script.js", "data.js", "i18n.js", "lab.js", "immersive.js", "immersive.css", "manifest.webmanifest",
   "vendor/three.min.js", "assets/diego.jpg", "assets/diego.webp", "assets/logo-personal.png",
   "assets/icon-192.png", "assets/Diego_Coras_CV_ES.pdf"
 ];

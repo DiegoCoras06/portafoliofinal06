@@ -520,7 +520,7 @@
     $("#modal").addEventListener("click", function (e) { if (e.target.id === "modal") showOverlay($("#modal"), false); });
     $("#popup").addEventListener("click", function (e) { if (e.target.id === "popup") window.showPopup(false); });
     runTerminal(); renderPalette(); initSphere(); loadGH(); initPWA();
-    addEventListener("load", initScene);
+    addEventListener("load", function () { if (!(window.__initImmersive && window.__initImmersive(state.theme))) initScene(); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();

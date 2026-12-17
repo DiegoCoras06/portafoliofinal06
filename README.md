@@ -22,3 +22,10 @@ Arrastra la carpeta a https://app.netlify.com/drop (o Vercel / GitHub Pages).
 
 ## Atajos
 `Ctrl+K` / `⌘K` paleta de comandos · botones EN/ES y ☾/☀ en la barra.
+
+## v6 · Capa inmersiva 3D
+- `immersive.js` + `immersive.css` (se cargan después de los archivos originales; no cambian contenido).
+- Fondo WebGL "viaje por el túnel": la cámara avanza con el scroll, núcleo holográfico con shaders, anillos hexagonales, rejilla synthwave e hitos 3D por sección. Clic en cualquier parte = pulso de energía.
+- Secuencia de arranque (1 vez por sesión, clic para saltar), HUD con sección/progreso/reloj, navegación por puntos, retícula de cursor, tarjetas holográficas, botones magnéticos y títulos que se "decodifican".
+- Respeta `prefers-reduced-motion`, baja la resolución sola si el equipo va lento y, sin WebGL, vuelve a la escena anterior.
+- Para quitarla: borra las dos líneas de `immersive.*` en `index.html`.

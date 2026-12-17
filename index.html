@@ -27,6 +27,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="./style.css"/>
+    <link rel="stylesheet" href="./immersive.css"/>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"Person","name":"Diego Alejandro Coras Bendaño","email":"diego.coras.27@unsch.edu.pe","url":"https://github.com/DiegoCoras06","jobTitle":"Estudiante de Ingeniería de Sistemas","alumniOf":"Universidad Nacional de San Cristóbal de Huamanga","address":{"@type":"PostalAddress","addressLocality":"Ayacucho","addressCountry":"PE"},"sameAs":["https://github.com/DiegoCoras06"]}
     </script>
@@ -35,8 +36,18 @@
     <script src="./i18n.js" defer></script>
     <script src="./script.js" defer></script>
     <script src="./lab.js" defer></script>
+    <script src="./immersive.js" defer></script>
   </head>
   <body>
+    <!-- Secuencia de arranque (se muestra una vez por sesión) -->
+    <div id="boot" aria-hidden="true">
+      <div class="boot-core">
+        <div class="boot-ring"></div><span class="boot-logo">DC</span>
+        <pre class="boot-log"></pre>
+        <div class="boot-bar"><i></i></div>
+        <div class="boot-meta"><span class="boot-num">000%</span><span class="boot-skip">CLICK PARA SALTAR</span></div>
+      </div>
+    </div>
     <a class="skip" href="#about-me" data-i18n="skip">Saltar al contenido</a>
     <div id="progress" aria-hidden="true"></div>
     <div id="cursor-halo" aria-hidden="true"></div>
